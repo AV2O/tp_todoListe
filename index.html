@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO list</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="javascript/todo.js" defer></script>
+    <script src="javascript/slide.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <h1>Ma liste de courses</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Ma liste contient <span id="compteur">X</span> produits</h2>
+            <hr>
+            <button id="ajout" type="button">+ Ajouter un produit</button>
+            <button id="vider" type="button">Vider ma liste de courses</button>
+            <ul class="listes">
+                <li>POMMES <button type="button" class="supp">X</button></li>
+                <li>POIRES <button type="button" class="supp">X</button></li>
+                <li>PECHES <button type="button" class="supp">X</button></li>
+                <li>ABRICOTS <button type="button" class="supp">X</button></li>
+            </ul>
+        </section>
+        <hr>
+        <section id="slide-section">
+            <h2>Slide des produits</h2>
+            <hr>
+            <nav>
+                <button id="slide-prev" type="button"><i class="fa-solid fa-caret-left"></i></button>
+                <div id="slide-container">
+                    <ul class="slides">
+                    
+                    </ul>
+                </div>
+                <button id="slide-next" type="button"><i class="fa-solid fa-caret-right"></i></button>
+            </nav>
+            <nav class="judebox">
+                <button id="play" type="button"><i class="fas fa-play"> Play</i></button>
+                <button id="stop" type="button"><i class="fas fa-stop"> Stop</i></button>
+                <button id="random" type="button"><i class="fas fa-random"> Aleatoire</i></i></button>
+            </nav>
+        </section>
+
+    </main>
+</body>
+
+</html>
